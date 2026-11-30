@@ -25,20 +25,17 @@ body {
   100% { background-position: 0% 50%; }
 }
 
-/* গ্লো */
-.glow { position: absolute; width: 300px; height: 300px; border-radius: 50%; filter: blur(100px); opacity: 0.45; z-index: 0; }
+.glow { position: absolute; width: 300px; height: 300px; border-radius: 50%; filter: blur(100px); opacity: 0.45; z-index: 0; pointer-events: none; }
 .glow.one   { background: #ff6b9d; top: -80px; left: -80px; }
 .glow.two   { background: #c471ed; bottom: -80px; right: -80px; }
 .glow.three { background: #ffd86b; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 400px; height: 400px; opacity: 0.25; }
 
-/* হার্ট */
-.heart { position: absolute; bottom: -50px; color: #ff4d6d; font-size: 24px; animation: floatUp linear infinite; opacity: 0.7; z-index: 1; pointer-events: none; }
+.heart { position: absolute; bottom: -50px; color: #ff4d6d; font-size: 24px; animation: floatUp linear infinite; opacity: 0.7; z-index: 2; pointer-events: none; }
 @keyframes floatUp {
   0%   { transform: translateY(0) scale(1) rotate(0deg); opacity: 0.8; }
   100% { transform: translateY(-110vh) scale(1.6) rotate(360deg); opacity: 0; }
 }
 
-/* বেলুন */
 .balloon {
   position: absolute;
   bottom: -100px;
@@ -46,7 +43,7 @@ body {
   height: 65px;
   border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
   animation: floatBalloon linear forwards;
-  z-index: 2;
+  z-index: 20;
   box-shadow: inset -5px -5px 15px rgba(0,0,0,0.1);
   pointer-events: none;
 }
@@ -65,13 +62,12 @@ body {
   100% { transform: translateY(-120vh) rotate(5deg); opacity: 0; }
 }
 
-/* ফুল */
 .flower {
   position: absolute;
   bottom: -60px;
   font-size: 40px;
   animation: floatFlower linear forwards;
-  z-index: 2;
+  z-index: 30;
   pointer-events: none;
 }
 @keyframes floatFlower {
@@ -81,7 +77,6 @@ body {
   100% { transform: translateY(-120vh) rotate(360deg) scale(1.2); opacity: 0; }
 }
 
-/* ভাসমান লেখা */
 .floating-text {
   position: absolute;
   bottom: -50px;
@@ -92,7 +87,7 @@ body {
   text-shadow: 0 0 15px #d6336c, 0 0 30px #ff6b9d;
   white-space: nowrap;
   animation: floatText linear forwards;
-  z-index: 3;
+  z-index: 40;
   pointer-events: none;
 }
 @keyframes floatText {
@@ -102,7 +97,6 @@ body {
   100% { transform: translateY(-110vh) scale(1.2) rotate(10deg); opacity: 0; }
 }
 
-/* কার্ড */
 .card {
   background: linear-gradient(145deg, #fff0f5, #ffb3c6);
   backdrop-filter: blur(20px);
@@ -114,7 +108,7 @@ body {
   width: 100%;
   box-shadow: 0 30px 70px rgba(180, 30, 90, 0.4), inset 0 0 30px rgba(255, 255, 255, 0.8);
   position: relative;
-  z-index: 10;
+  z-index: 1;
   animation: popIn 1.3s cubic-bezier(0.22, 1, 0.36, 1);
   margin: 20px 0; 
 }
@@ -148,7 +142,6 @@ h1 {
   text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
 }
 
-/* ছবি */
 .photo-container {
   display: flex;
   justify-content: center;
@@ -298,7 +291,6 @@ input[type="date"]:focus {
 }
 #musicBtn:hover { transform: scale(1.15) rotate(10deg); }
 
-/* রেসপন্সিভ ডিজাইন */
 @media (max-width: 768px) {
   .card { padding: 30px 20px; border-radius: 30px; max-width: 90%; }
   h1 { font-size: 3rem; }
