@@ -4,16 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday, Liza ❤️</title>
-<!-- গুগল ফন্ট -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
-<!-- সিএসএস ফাইল লিংক -->
-<link rel="stylesheet" href="css/style.css">
+<!-- CSS ফাইল লিংক -->
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ব্যাকগ্রাউন্ড গ্লো -->
   <div class="glow one"></div>
   <div class="glow two"></div>
   <div class="glow three"></div>
@@ -23,10 +21,9 @@
     <source src="audio/song.mp3" type="audio/mpeg">
   </audio>
 
-  <!-- মিউজিক বাটন -->
   <button id="musicBtn" onclick="toggleMusic()" title="Music On/Off">🔊</button>
 
-  <!-- লক স্ক্রিন -->
+  <!-- 🔐 লক স্ক্রিন -->
   <div class="card" id="lockScreen">
     <div class="lock-icon">🎁</div>
     <h1>একটা সারপ্রাইজ...</h1>
@@ -37,18 +34,16 @@
     <div class="error" id="errorMsg"></div>
   </div>
 
-  <!-- সারপ্রাইজ স্ক্রিন -->
+  <!-- 🎉 সারপ্রাইজ স্ক্রিন -->
   <div class="card hidden" id="birthdayScreen">
     <div class="cake">🎂</div>
     <h1>Happy Birthday!</h1>
     <div class="name">লিজা ❤️</div>
     
-    <!-- ছবি -->
     <div class="photo-container">
-      <img src="img/liza.jpg" alt="Liza">
+      <img src="liza.jpg" alt="Liza">
     </div>
 
-    <!-- মেসেজ -->
     <p class="message">
       আমার জীবনের সবচেয়ে সুন্দর মানুষটিকে শুভ জন্মদিন। 🎂<br>
       তোমার হাসিতে যে শান্তি আছে, তা আমার পুরো পৃথিবীকে আলোকিত করে।<br>
@@ -56,14 +51,12 @@
       সৃষ্টিকর্তার কাছে প্রতিদিন শুধু একটাই প্রার্থনা—তোমার এই হাসিটা যেন কোনোদিন ম্লান না হয়। 
     </p>
     
-    <!-- ইসমাইলের নাম -->
     <div class="sender">
       ভালোবাসি তোমাকে,<br>
       <span>ইসমাইল ❤️</span>
     </div>
 
     <button onclick="showSurprise()">একটা ছোট্ট সারপ্রাইজ দেখো 💝</button>
-    
     <div id="surprise">
       লিজা, তুমি আমার জীবনের শ্রেষ্ঠ উপহার! 💖<br>
       আজকের দিনটা তোমার জীবনের সবচেয়ে আনন্দময় দিন হোক।<br>
@@ -71,7 +64,7 @@
     </div>
   </div>
 
-  <!-- জাভাস্ক্রিপ্ট ফাইল লিংক -->
-  <script src="script.js"></script>
+<!-- JS ফাইল লিংক -->
+<script src="script.js"></script>
 </body>
 </html>
