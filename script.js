@@ -1,6 +1,6 @@
 const CORRECT_DATE = "2007-12-15";
 
-// ভাসমান হার্ট
+// হার্ট
 const hearts = ['❤️', '💖', '💕', '💗', '🌸', '💝', '✨'];
 function createHeart() {
   const h = document.createElement('div');
@@ -14,7 +14,7 @@ function createHeart() {
 }
 setInterval(createHeart, 350);
 
-// বেলুন তৈরি
+// বেলুন
 function createBalloons() {
   const colors = ['#ff4d6d', '#ffb3c6', '#ffd86b', '#c471ed', '#67e8f9', '#a12b6e'];
   setInterval(() => {
@@ -30,7 +30,7 @@ function createBalloons() {
   }, 400); 
 }
 
-// ফুল তৈরি
+// ফুল
 function createFlowers() {
   const flowers = ['🌹', '🌸', '🌺', '💐', '🌷'];
   setInterval(() => {
@@ -45,7 +45,7 @@ function createFlowers() {
   }, 500); 
 }
 
-// ভাসমান লেখা তৈরি
+// ভাসমান লেখা
 function createFloatingTexts() {
   const texts = ["Happy Birthday Liza", "Happy Birthday Liza 🎂", "Love You Liza ❤️", "Happy Birthday Liza 🎉", "Happy Birthday Liza 🎈"];
   setInterval(() => {
@@ -60,12 +60,11 @@ function createFloatingTexts() {
   }, 300); 
 }
 
-// সারপ্রাইজ দেখানো
 function showSurprise() {
   document.getElementById('surprise').classList.add('show');
 }
 
-// তারিখ চেক করা
+// তারিখ চেক
 function checkDate() {
   const input = document.getElementById('dateInput').value;
   const error = document.getElementById('errorMsg');
@@ -102,13 +101,12 @@ function checkDate() {
   }
 }
 
-// কার্ড শেক করা
 function shakeCard(el) {
   el.classList.add('shake');
   setTimeout(() => el.classList.remove('shake'), 500);
 }
 
-// মিউজিক কন্ট্রোল
+// মিউজিক
 let playing = false;
 function toggleMusic() {
   const music = document.getElementById('bgMusic');
